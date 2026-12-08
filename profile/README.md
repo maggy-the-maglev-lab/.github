@@ -43,4 +43,4 @@ Contributions are welcome! The `main` branch of each repository is protected, so
 3. Have the pull request reviewed before it is merged into `main`.
 
 ## Credit
-This project is the result of a lot of work done by previous students and other contributors at NTNU, the University of Padova and the University of Stavanger. Previous project reports and theses can be found in the [Take-home Maglev lab repository](https://github.com/Hansolini/Take-home-Maglev-lab).
+This project is the result of a lot of work done by previous students and other contributors at NTNU, the University of Padova and the University of Stavanger. Previous project reports and theses can be found in Maggy's [Literature Repository](https://github.com/maggy-the-maglev-lab/maggy-literature).
