@@ -30,7 +30,7 @@ The following is a [demonstration of the system and its capabilities](https://yo
 Are you using Maggy as part of your course? Take a look at the [MATLAB toolbox](https://github.com/riccardoantonello/MagLevTbx), which has everything you need to interface with the hardware and run controllers from MATLAB/Simulink.
 
 ### Control Design
-If you are going to be working on the control side of Maggy, or are just interested in what previous students have written about in their theses, check out the [Take-home Maglev lab repository](https://github.com/Hansolini/Take-home-Maglev-lab). It contains previous reports and theses as well as a simulator of the system. The MATLAB toolbox mentioned above is probably also a great resource!
+If you are going to be working on the control side of Maggy, or are just interested in what previous students have written about in their theses, check out Maggy's [Literature Repository](https://github.com/maggy-the-maglev-lab/maggy-literature) and the [Take-home Maglev lab repository](https://github.com/Hansolini/Take-home-Maglev-lab). They contain previous reports and theses as well as a simulator of the system. The MATLAB toolbox mentioned above is probably also a great resource!
 
 ### Hardware Design
 For working on further improving the hardware design of Maggy, take a look at the [hardware repository](https://github.com/maggy-the-maglev-lab/maggy-hardware), which contains the KiCad project, documentation and production files for the PCB.
